@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="590" viewBox="0 0 984 590" role="img" aria-labelledby="title" font-family="sans-serif">
+  <title id="title">Six feeds · one large tile</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="984" height="590" rx="9" fill="#081822"/>
+  <g transform="translate(12 12)">
+    <rect width="640" height="360" fill="#14505a"/>
+    <rect width="640" height="360" fill="url(#grid)"/>
+    <g transform="translate(320 180)" stroke="#ddf7ff" opacity=".55" fill="none">
+      <circle r="97"/><circle r="56"/>
+      <path d="M-111 0H111 M0 -111V111"/>
+    </g>
+    <rect x="10" y="10" width="100" height="27" rx="4" fill="#071725" opacity=".92"/>
+    <text x="20" y="29" font-size="16" fill="#f1faff">Alpha</text>
+  </g>
+  <g transform="translate(652 12)">
+    <rect width="320" height="180" fill="#26486d"/>
+    <rect width="320" height="180" fill="url(#grid)"/>
+    <g transform="translate(160 90)" stroke="#ddf7ff" opacity=".55" fill="none">
+      <circle r="49"/><circle r="28"/>
+      <path d="M-63 0H63 M0 -63V63"/>
+    </g>
+    <rect x="10" y="10" width="100" height="27" rx="4" fill="#071725" opacity=".92"/>
+    <text x="20" y="29" font-size="16" fill="#f1faff">Bravo</text>
+  </g>
+  <g transform="translate(652 192)">
+    <rect width="320" height="180" fill="#4a3766"/>
+    <rect width="320" height="180" fill="url(#grid)"/>
+    <g transform="translate(160 90)" stroke="#ddf7ff" opacity=".55" fill="none">
+      <circle r="49"/><circle r="28"/>
+      <path d="M-63 0H63 M0 -63V63"/>
+    </g>
+    <rect x="10" y="10" width="100" height="27" rx="4" fill="#071725" opacity=".92"/>
+    <text x="20" y="29" font-size="16" fill="#f1faff">Charlie</text>
+  </g>
+  <g transform="translate(12 372)">
+    <rect width="320" height="180" fill="#1e524c"/>
+    <rect width="320" height="180" fill="url(#grid)"/>
+    <g transform="translate(160 90)" stroke="#ddf7ff" opacity=".55" fill="none">
+      <circle r="49"/><circle r="28"/>
+      <path d="M-63 0H63 M0 -63V63"/>
+    </g>
+    <rect x="10" y="10" width="100" height="27" rx="4" fill="#071725" opacity=".92"/>
+    <text x="20" y="29" font-size="16" fill="#f1faff">Delta</text>
+  </g>
+  <g transform="translate(332 372)">
+    <rect width="320" height="180" fill="#5b3d29"/>
+    <rect width="320" height="180" fill="url(#grid)"/>
+    <g transform="translate(160 90)" stroke="#ddf7ff" opacity=".55" fill="none">
+      <circle r="49"/><circle r="28"/>
+      <path d="M-63 0H63 M0 -63V63"/>
+    </g>
+    <rect x="10" y="10" width="100" height="27" rx="4" fill="#071725" opacity=".92"/>
+    <text x="20" y="29" font-size="16" fill="#f1faff">Echo</text>
+  </g>
+  <g transform="translate(652 372)">
+    <rect width="320" height="180" fill="#375270"/>
+    <rect width="320" height="180" fill="url(#grid)"/>
+    <g transform="translate(160 90)" stroke="#ddf7ff" opacity=".55" fill="none">
+      <circle r="49"/><circle r="28"/>
+      <path d="M-63 0H63 M0 -63V63"/>
+    </g>
+    <rect x="10" y="10" width="100" height="27" rx="4" fill="#071725" opacity=".92"/>
+    <text x="20" y="29" font-size="16" fill="#f1faff">Foxtrot</text>
+  </g>
+  <text x="20" y="576" font-size="15" fill="#b4eedb">Synthetic test patterns</text>
+  <text x="964" y="576" text-anchor="end" font-size="15" fill="#c3d8e6">Six feeds · one large tile</text>
+</svg>

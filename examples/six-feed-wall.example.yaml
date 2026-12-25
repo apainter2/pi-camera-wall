@@ -1,0 +1,29 @@
+# Shared configuration snapshot for both deployed viewers.
+# Stream labels and URLs below are fictional.
+spacing: 0
+feeds:
+  Alpha: "rtsp://alpha.example.invalid/demo"
+  Bravo: "rtsp://bravo.example.invalid/demo"
+  Charlie: "rtsp://charlie.example.invalid/demo"
+  Delta: "rtsp://delta.example.invalid/demo"
+  Echo: "rtsp://echo.example.invalid/demo"
+  Foxtrot: "rtsp://foxtrot.example.invalid/demo"
+displays:
+  - mode: "1920x1080@60"
+    layout: |
+      a a b
+      a a c
+      d e f
+    viewports:
+      - slot: a
+        feeds: [Alpha]
+      - slot: b
+        feeds: [Bravo]
+      - slot: c
+        feeds: [Charlie]
+      - slot: d
+        feeds: [Delta]
+      - slot: e
+        feeds: [Echo]
+      - slot: f
+        feeds: [Foxtrot]
